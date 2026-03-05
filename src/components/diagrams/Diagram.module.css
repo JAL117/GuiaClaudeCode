@@ -1,0 +1,15 @@
+.diagram {
+  width: 100%;
+}
+
+.diagramSingle {
+  max-width: 480px;
+}
+
+.diagramSubagents {
+  max-width: 520px;
+}
+
+.diagramTeams {
+  max-width: 540px;
+}

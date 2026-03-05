@@ -1,0 +1,59 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap');
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  /* Mode: Single */
+  --single-accent: #0EA5E9;
+  --single-accent-light: #E0F2FE;
+  --single-accent-mid: #BAE6FD;
+  --single-accent-dark: #0369A1;
+
+  /* Mode: Sub-agents */
+  --subagents-accent: #8B5CF6;
+  --subagents-accent-light: #EDE9FE;
+  --subagents-accent-mid: #DDD6FE;
+  --subagents-accent-dark: #6D28D9;
+
+  /* Mode: Teams */
+  --teams-accent: #F59E0B;
+  --teams-accent-light: #FEF3C7;
+  --teams-accent-mid: #FDE68A;
+  --teams-accent-dark: #B45309;
+
+  /* Neutral palette */
+  --slate-50: #F8FAFC;
+  --slate-100: #F1F5F9;
+  --slate-200: #E2E8F0;
+  --slate-300: #CBD5E1;
+  --slate-400: #94A3B8;
+  --slate-500: #64748B;
+  --slate-600: #475569;
+  --slate-700: #334155;
+  --slate-800: #1E293B;
+  --slate-900: #0F172A;
+
+  /* Semantic */
+  --green-success: #16A34A;
+  --green-bg: #F0FDF4;
+  --green-border: #BBF7D0;
+  --green-text: #15803D;
+  --red-error: #DC2626;
+  --red-bg: #FEF2F2;
+  --red-border: #FECACA;
+  --red-text: #B91C1C;
+}
+
+body {
+  font-family: 'DM Sans', system-ui, -apple-system, sans-serif;
+  color: var(--slate-800);
+  background: #FFFFFF;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}

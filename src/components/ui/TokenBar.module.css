@@ -1,0 +1,22 @@
+.container {
+  display: flex;
+  gap: 3px;
+  align-items: center;
+}
+
+.segment {
+  width: 20px;
+  height: 8px;
+  border-radius: 4px;
+  transition: background 0.3s;
+}
+
+.segmentInactive {
+  background: #E2E8F0;
+}
+
+.label {
+  font-size: 10px;
+  color: #64748B;
+  margin-left: 6px;
+}
